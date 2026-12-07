@@ -4,9 +4,9 @@
   "account_id": 1958991,
   "range": {
     "from": "2012-01-01",
-    "to": "2026-11-29"
+    "to": "2026-12-06"
   },
-  "observed_on": "2026-11-29",
+  "observed_on": "2026-12-06",
   "collected_with": "gitbonsai 0.4.0",
   "language_colors": {
     "C": "#555555",
@@ -11025,9 +11025,9 @@
     },
     {
       "date": "2026-11-17",
-      "total": 6,
+      "total": 7,
       "by_language": {
-        "Python": 6
+        "Python": 7
       }
     },
     {
@@ -11097,6 +11097,57 @@
       "by_language": {
         "C++": 6,
         "HTML": 2
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "total": 31,
+      "by_language": {
+        "C++": 19,
+        "HTML": 12
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "total": 2,
+      "by_language": {
+        "C++": 2
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "total": 9,
+      "by_language": {
+        "Python": 9
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "total": 6,
+      "by_language": {
+        "Python": 6
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "total": 15,
+      "by_language": {
+        "Python": 13
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "total": 23,
+      "by_language": {
+        "C++": 11,
+        "Python": 12
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "total": 1,
+      "by_language": {
+        "Python": 1
       }
     }
   ],
